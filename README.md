@@ -5,6 +5,8 @@ Based on the starter template for [Learn Next.js](https://nextjs.org/learn).
 
 ## Getting Started
 
+Requires Node.js 20.9 or newer.
+
 1. **Install dependencies:**
 	```bash
 	npm install
@@ -22,10 +24,10 @@ Based on the starter template for [Learn Next.js](https://nextjs.org/learn).
 	npm start
 	```
 
-## Deployment
+4. **Run lint checks:**
+	```bash
+	npm run lint
+	```
 
-This project is automatically deployed with [Vercel](https://vercel.com/).
-
-**Live site:** [https://your-vercel-deployment-url.vercel.app](https://your-vercel-deployment-url.vercel.app)
-
-Replace the above link with your actual Vercel deployment URL if different.
+Set the `SITE_URL` environment variable to the deployed site origin to enable
+absolute Open Graph image URLs in metadata.

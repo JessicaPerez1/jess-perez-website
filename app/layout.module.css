@@ -1,0 +1,168 @@
+.headerNoBreak {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .headerNoBreak {
+    white-space: normal;
+  }
+}
+
+.container {
+  top: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  position: absolute;
+  margin: 1rem;
+  border: 0.3px solid white;
+  border-radius: 6px;
+}
+
+.innerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1rem;
+  padding: 0.5rem 1.5rem;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  position: sticky;
+  top: 1rem;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.name {
+  font-size: clamp(18px, 3vw, 27px);
+  font-weight: 500;
+  transition: font-size 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.siteName {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.3s ease, font-size 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.siteName:hover {
+  color: #fc00ff;
+}
+
+.siteNameActive,
+.siteNameActive:hover {
+  color: #fc00ff;
+}
+
+.name,
+.title {
+  margin: 0rem;
+}
+
+.title,
+.title a {
+  font-size: clamp(11px, 2vw, 16px);
+  transition: font-size 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.contactSection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin-top: 1.25rem;
+}
+
+.emailLink {
+  color: white !important;
+  font-size: clamp(10px, 1.6vw, 13px) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.emailUnderline {
+  text-decoration-color: rgb(0 255 252 / 45%);
+}
+
+.emailLink.emailUnderline:hover {
+  color: #00fffc !important;
+}
+
+.emailLink:focus {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  text-decoration: underline;
+}
+
+.profileLinks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.3;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profileLinks a {
+  color: white;
+  font-size: clamp(10px, 1.6vw, 13px);
+}
+
+.profileLinks a:hover {
+  color: rgb(94, 92, 92);
+}
+
+.profileLinks a.linkedinLink:hover {
+  color: #fffc00;
+}
+
+.profileLinks a.githubLink:hover {
+  color: #fc00ff;
+}
+
+.profileLinks a.cvLink:hover {
+  color: #00fffc;
+}
+
+.profileLinks a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.navigation {
+  margin-top: 1.25rem;
+}
+
+.projectsLink {
+  color: white;
+  font-size: clamp(20px, 1.6vw, 22px);
+  transition: color 0.3s ease;
+}
+
+.projectsLink:hover {
+  color: #fc00ff;
+}
+
+.projectsLinkActive,
+.projectsLinkActive:hover {
+  color: #fc00ff;
+}
+
+.projectsLink:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

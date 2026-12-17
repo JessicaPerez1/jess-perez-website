@@ -14,43 +14,12 @@ body {
   font-size: 18px;
 }
 
-
-
 a {
   font-weight: 100;
   font-size: 16px;
   color: white;
   text-decoration: none;
   transition: font-size 0.3s ease, color 0.3s ease;
-}
-
-.menuLink {
-  color: rgb(176, 175, 175) !important;
-  transition: color 0.3s ease;
-}
-
-a:hover, .menuLink:hover {
-  color: rgb(94, 92, 92) !important;
-}
-
-
-/* All links except menu links use white color by default */
-.content a,
-.section a,
-.list a,
-.projectTitleNoBreak a {
-  color: white;
-}
-
-/* Menu links keep their original color */
-.menu a {
-  color: rgb(176, 175, 175);
-  transition: color 0.3s ease;
-}
-
-/* Restore hover for all links */
-a:hover, .menu a:hover {
-  color: rgb(94, 92, 92);
 }
 
 a:hover {
@@ -69,19 +38,12 @@ a:hover {
   }
 }
 
-a:hover {
-  color: rgb(94, 92, 92);
-}
-
-a:focus {
-  text-decoration: line-through;
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 
 * {
   box-sizing: border-box;
 }
 
-img {
-  max-width: 100%;
-  display: block;
-}
