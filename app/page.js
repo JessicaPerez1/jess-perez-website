@@ -1,5 +1,5 @@
-import About from "../components/About";
+import { permanentRedirect } from "next/navigation";
 
 export default function HomePage() {
-  return <About />;
+  permanentRedirect("/projects");
 }

@@ -1,44 +1,43 @@
 "use client";
 
-import PropTypes from "prop-types";
-import React, { useState, useEffect } from "react";
-import anime from "animejs";
+import { useEffect, useState } from "react";
 import styles from "./splashScreen.module.css";
 
-SplashScreen.propTypes = {
-  finishLoading: PropTypes.func.isRequired,
-};
+const DISPLAY_DURATION_MS = 1800;
+const EXIT_DURATION_MS = 450;
 
-export default function SplashScreen({ finishLoading }) {
-  const [isMounted, setIsMounted] = useState(false);
+export default function SplashScreen() {
+  const [isVisible, setIsVisible] = useState(true);
+  const [isExiting, setIsExiting] = useState(false);
 
   useEffect(() => {
-    const animate = () => {
-      const loader = anime.timeline({
-        complete: () => finishLoading(),
-      });
+    const exitTimer = window.setTimeout(
+      () => setIsExiting(true),
+      DISPLAY_DURATION_MS,
+    );
+    const removeTimer = window.setTimeout(
+      () => setIsVisible(false),
+      DISPLAY_DURATION_MS + EXIT_DURATION_MS,
+    );
 
-      loader.add({
-        targets: ".container",
-        duration: 2000,
-        easing: "easeInOutExpo",
-      });
+    return () => {
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(removeTimer);
     };
+  }, []);
 
-    const timeout = setTimeout(() => setIsMounted(true), 500);
-    animate();
-    return () => clearTimeout(timeout);
-  }, [finishLoading]);
+  if (!isVisible) return null;
 
   return (
-    <div className={styles.containerOuter}>
-      <section className={styles.container}>
-        <p className={styles.glitch}>
-          <span aria-hidden="true"> Jessica Perez-Jacob </span>
-          Jessica Perez-Jacob
-          <span aria-hidden="true"> Jessica Perez-Jacob </span>
-        </p>
-      </section>
+    <div
+      className={`${styles.containerOuter} ${isExiting ? styles.exiting : ""}`}
+      aria-hidden="true"
+    >
+      <p className={styles.glitch}>
+        <span>Jessica Perez-Jacob</span>
+        Jessica Perez-Jacob
+        <span>Jessica Perez-Jacob</span>
+      </p>
     </div>
   );
 }

@@ -1,42 +1,90 @@
 [
+   {
+    "title": "Popcorn For The People",
+    "description": "Build new Shopify platform.",
+    "image": {
+      "src": "/assets/projects/popcornForThePpl.png",
+      "width": 2582,
+      "height": 1722
+    },
+    "date": "2025-09-02",
+    "href": "https://www.popcornforthepeople.com/"
+  },
   {
     "title": "Best Buy",
+    "description": "Drive online retail growth thanks to ad services.",
+    "image": {
+      "src": "/assets/projects/bestBuy.png",
+      "width": 1004,
+      "height": 1540
+    },
     "date": "2025-01-02",
     "href": "https://www.bestbuy.com/"
   },
   {
-    "title": "Gatorade AI Bottle",
-    "date": "2024-09-02",
-    "href": "https://www.gatorade.com/"
-  },
-  {
     "title": "Practising Law Institute",
-    "date": "2024-03-02",
+    "description": "Reimagine its learning hub for the member community  and create a custom experience from landing to learning.",
+    "image": {
+      "src": "/assets/projects/practisingLawInstitute.png",
+      "width": 1582,
+      "height": 1748
+    },
+    "date": "2024-07-02",
     "href": "https://www.pli.edu/"
   },
   {
     "title": "BNP Paribas Indian Wells Tennis Tournament",
+    "description": "New web platform for the BNP Paribas Open tennis tournament.",
+    "image": {
+      "src": "/assets/projects/BNP.png",
+      "width": 750,
+      "height": 1540
+    },
     "date": "2024-01-02",
     "href": "https://bnpparibasopen.com/"
   },
   {
     "title": "First Street Foundation - Risk Factor",
+    "description": "Climate risk data and insights for properties across the United States.",
+    "image": {
+      "src": "/assets/projects/firstStreet.png",
+      "width": 2454,
+      "height": 1750
+    },
     "date": "2023-08-02",
     "href": "https://firststreet.org/press/first-street-announces-rebranding-and-integration-of-risk-factor-into-first-street-"
   },
   {
     "title": "Harley Davidson",
+    "description": "Guided purchase experience for the finance and insurance programs.",
+    "image": {
+      "src": "/assets/projects/harleyDavidson.png",
+      "width": 1334,
+      "height": 1342
+    },
     "date": "2023-03-01",
     "href": "https://www.harley-davidson.com/us/en/tools/estimate-payment.html"
   },
   {
-    "title": "SSENSE Android app",
-    "date": "2021-08-01",
-    "href": "https://play.google.com/store/apps/details?id=ssense.android.prod&pcampaignid=web_share/"
-  },
-  {
     "title": "Vistaprint",
+    "description": "Custom print and marketing materials for businesses.",
+    "image": {
+      "src": "/assets/projects/vistaprint.png",
+      "width": 1878,
+      "height": 1710
+    },
     "date": "2022-05-01",
     "href": "https://www.vistaprint.com/"
+  },
+    {
+    "title": "SSENSE Android app",
+    "description": "SSENSE Android app.",
+    "image": {
+      "src": "/assets/projects/ssense.png?v=2",
+      "width": 1340,
+      "height": 1654
+    },
+    "date": "2021-08-01",
+    "href": "https://play.google.com/store/apps/details?id=ssense.android.prod&pcampaignid=web_share/"
   }
 ]
